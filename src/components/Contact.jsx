@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const API_URL = "https://YOUR-RENDER-ADDRESS.onrender.com";
+const API_URL = "https://risewaybackend.onrender.com";
 
 function Contact() {
   const [name, setName] = useState("");
