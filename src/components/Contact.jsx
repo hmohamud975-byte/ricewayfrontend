@@ -1,7 +1,6 @@
 import { useState } from "react";
 
-const API_URL =
-  process.env.REACT_APP_API_URL || "https://YOUR-RENDER-ADDRESS.onrender.com";
+const API_URL = "https://YOUR-RENDER-ADDRESS.onrender.com";
 
 function Contact() {
   const [name, setName] = useState("");
@@ -14,11 +13,11 @@ function Contact() {
     setStatus("sending");
 
     try {
-const res = await fetch(`${API_URL}/api/messages`, {
-  method: "POST",
-  headers: { "Content-Type": "application/json" },
-  body: JSON.stringify({ name, email, message }),
-});
+      const res = await fetch(`${API_URL}/api/messages`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, email, message }),
+      });
 
       if (!res.ok) throw new Error("Failed");
 
